@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-11-27",
+   "issued": "2026-11-27T08:00:00.003371+02:00",
+   "subject": "Australia Sanctions Iran-Linked Arsonists as Kuwait Probe Offered",
+   "preheader": "Tehran offers joint investigations into the Kuwait drone strike even as a new underground site accelerates between Natanz and Isfahan.",
+   "url": "https://www.sitrepisr.com/reports/2026-11-27/"
+  },
+  {
    "slug": "2026-11-26",
    "issued": "2026-11-26T08:00:00.003723+02:00",
    "subject": "Israel Kills Hamas Security Chiefs as Houthis Hit Saudi Ports",
