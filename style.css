@@ -1,0 +1,26 @@
+@font-face{font-family:"IBM Plex Sans";src:url(/assets/IBMPlexSans-Regular.ttf)}
+@font-face{font-family:"IBM Plex Sans";font-weight:bold;src:url(/assets/IBMPlexSans-Bold.ttf)}
+@font-face{font-family:"IBM Plex Sans";font-style:italic;src:url(/assets/IBMPlexSans-Italic.ttf)}
+@font-face{font-family:"IBM Plex Mono";font-weight:bold;src:url(/assets/IBMPlexMono-Bold.ttf)}
+@font-face{font-family:"IBM Plex Mono";font-weight:500;src:url(/assets/IBMPlexMono-Medium.ttf)}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1a1f26;font:17px/1.6 "IBM Plex Sans",Helvetica,Arial,sans-serif}
+main{max-width:640px;margin:auto;padding:20px 18px 48px}
+a{color:#12355b}
+.mast{display:block;font:bold 16px/1.3 "IBM Plex Mono",monospace;letter-spacing:.06em;color:#12355b;text-decoration:none;
+ border-bottom:3px solid #12355b;padding-bottom:6px;margin-bottom:22px}
+.mast span,.date{font-weight:500;color:#66717d}
+.date{font:500 13px "IBM Plex Mono",monospace;letter-spacing:.04em}
+h1{font-size:24px;line-height:1.3;margin:6px 0 6px}
+.pre{color:#66717d;margin:0 0 20px}
+h2{font:bold 13px/1.3 "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#12355b;
+ border-bottom:1px solid #cfd5db;padding-bottom:4px;margin:30px 0 12px}
+h3{font-size:16px;color:#0b7a75;margin:20px 0 6px}
+p{margin:0 0 14px} ul{padding-left:20px;margin:0 0 14px} li{margin:0 0 8px}
+.files a{display:inline-block;font:bold 13px "IBM Plex Mono",monospace;letter-spacing:.06em;margin-right:16px}
+.latest{display:block;background:#f2f5f8;border-left:4px solid #12355b;padding:14px 16px;margin:0 0 28px;color:#1a1f26;text-decoration:none}
+.latest b{display:block;font:bold 12px "IBM Plex Mono",monospace;letter-spacing:.08em;color:#0b7a75;margin-bottom:4px}
+.latest strong{display:block;font-size:20px;line-height:1.3;margin:4px 0}
+.list a{display:block;padding:10px 0;border-bottom:1px solid #cfd5db;color:#1a1f26;text-decoration:none}
+.list a strong{display:block;font-weight:bold;line-height:1.35}
+footer{font-size:12px;color:#66717d;border-top:1px solid #cfd5db;padding-top:8px;margin-top:32px}
