@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-11-26",
+   "issued": "2026-11-26T08:00:00.003723+02:00",
+   "subject": "Israel Kills Hamas Security Chiefs as Houthis Hit Saudi Ports",
+   "preheader": "Saudi coalition reports only minor damage at Jazan, but the Houthi claim on Jeddah rests on a single spokesman.",
+   "url": "https://www.sitrepisr.com/reports/2026-11-26/"
+  },
+  {
    "slug": "2026-11-25",
    "issued": "2026-11-25T12:37:02.460873+02:00",
    "subject": "Iran Downs US Drones, Mines Tankers In Hormuz",
