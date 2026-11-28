@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-11-28",
+   "issued": "2026-11-28T08:00:00.006020+02:00",
+   "subject": "IDF Strike Kills Two MSF Clinic Guards in Gaza",
+   "preheader": "Kuwait handed Iran's ambassador a formal protest note over a drone Rome says was Iranian-made \u2014 a threshold Gulf states have avoided all war.",
+   "url": "https://www.sitrepisr.com/reports/2026-11-28/"
+  },
+  {
    "slug": "2026-11-27",
    "issued": "2026-11-27T08:00:00.003371+02:00",
    "subject": "Australia Sanctions Iran-Linked Arsonists as Kuwait Probe Offered",
