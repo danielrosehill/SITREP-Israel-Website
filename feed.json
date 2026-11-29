@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-11-29",
+   "issued": "2026-11-29T08:00:00.006204+02:00",
+   "subject": "Netanyahu Offers Eisenkot First Rotation As PM",
+   "preheader": "Iran floats reopening Hormuz within two days as the rial hits a record low and Baghdad border closures bite.",
+   "url": "https://www.sitrepisr.com/reports/2026-11-29/"
+  },
+  {
    "slug": "2026-11-28",
    "issued": "2026-11-28T08:00:00.006020+02:00",
    "subject": "IDF Strike Kills Two MSF Clinic Guards in Gaza",
