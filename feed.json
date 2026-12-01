@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-01",
+   "issued": "2026-12-01T08:00:00.002462+02:00",
+   "subject": "Iran Navy Vows Hormuz Action as Houthis Hit Saudi Plant",
+   "preheader": "A US official's leak to Channel 12 is doing the work of restraining Israel in public, not the battlefield.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-01/"
+  },
+  {
    "slug": "2026-11-30",
    "issued": "2026-11-30T08:00:00.004178+02:00",
    "subject": "Tankers Burn In Hormuz As Israel Clears Gaza Force",
