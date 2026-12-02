@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-02",
+   "issued": "2026-12-02T08:00:00.001129+02:00",
+   "subject": "Hezbollah Warns Lebanon as Beirut Roads Shut",
+   "preheader": "A soldier was killed by a vehicle during the protests, and the explosives case now sits before a court whose rulings cannot be appealed.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-02/"
+  },
+  {
    "slug": "2026-12-01",
    "issued": "2026-12-01T08:00:00.002462+02:00",
    "subject": "Iran Navy Vows Hormuz Action as Houthis Hit Saudi Plant",
