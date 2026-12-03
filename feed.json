@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-03",
+   "issued": "2026-12-03T08:00:00.001189+02:00",
+   "subject": "Houthi Missile Debris Hits Riyadh Tower as Beirut Unrest Grows",
+   "preheader": "Iran invokes Article 51 as US alerts citizens in three Gulf states; UK arrests two over alleged Iranian intelligence links.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-03/"
+  },
+  {
    "slug": "2026-12-02",
    "issued": "2026-12-02T08:00:00.001129+02:00",
    "subject": "Hezbollah Warns Lebanon as Beirut Roads Shut",
