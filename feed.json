@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-05",
+   "issued": "2026-12-05T08:00:00.002261+02:00",
+   "subject": "US F-16 Downed Near Hormuz as Iran Offers Talks",
+   "preheader": "Washington weighs a probable Iranian shootdown while Tehran opens a Pakistan-mediated channel and Hezbollah exits \"strategic patience.\"",
+   "url": "https://www.sitrepisr.com/reports/2026-12-05/"
+  },
+  {
    "slug": "2026-12-03",
    "issued": "2026-12-03T08:00:00.001189+02:00",
    "subject": "Houthi Missile Debris Hits Riyadh Tower as Beirut Unrest Grows",
