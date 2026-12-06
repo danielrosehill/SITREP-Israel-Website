@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-06",
+   "issued": "2026-12-06T08:00:00.002606+02:00",
+   "subject": "Israel Strikes Hamas Military Chief in Gaza",
+   "preheader": "A grenade hit Lebanese troops in Beirut as Iran claimed five tankers burned in Hormuz \u2014 three fronts, one 24-hour window.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-06/"
+  },
+  {
    "slug": "2026-12-05",
    "issued": "2026-12-05T08:00:00.002261+02:00",
    "subject": "US F-16 Downed Near Hormuz as Iran Offers Talks",
