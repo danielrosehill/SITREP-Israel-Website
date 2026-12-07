@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-07",
+   "issued": "2026-12-07T08:00:00.001897+02:00",
+   "subject": "Eisenkot Forms Emergency Government as Houthi Drone Hits Riyadh",
+   "preheader": "The Farasan Island power plant strike is the operationally meaningful Houthi attack \u2014 and it is being buried under the Riyadh tower headline.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-07/"
+  },
+  {
    "slug": "2026-12-06",
    "issued": "2026-12-06T08:00:00.002606+02:00",
    "subject": "Israel Strikes Hamas Military Chief in Gaza",
