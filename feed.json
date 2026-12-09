@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-09",
+   "issued": "2026-12-09T08:00:00.001143+02:00",
+   "subject": "Houthi Missile Hits Riyadh's Kingdom Tower, Injuring 13",
+   "preheader": "A pre-strike evacuation warning suggests the Olaya targeting was deliberate, not a lucky miss.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-09/"
+  },
+  {
    "slug": "2026-12-08",
    "issued": "2026-12-08T08:00:00.001458+02:00",
    "subject": "LNG Tanker Ablaze Near Hormuz as Katz Alleges Strike Plot",
