@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-14",
+   "issued": "2026-12-14T08:00:00.003004+02:00",
+   "subject": "IRGC Claims Kuwait Airbase Strike as Hormuz Tanker Burns",
+   "preheader": "Kuwait confirms only that its air defenses engaged hostile drones \u2014 no damage, no casualties, no independent proof.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-14/"
+  },
+  {
    "slug": "2026-12-09",
    "issued": "2026-12-09T08:00:00.001143+02:00",
    "subject": "Houthi Missile Hits Riyadh's Kingdom Tower, Injuring 13",
