@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-16",
+   "issued": "2026-12-16T08:00:00.002342+02:00",
+   "subject": "Iraq Orders Kataib Hezbollah Brigades Dissolved",
+   "preheader": "The 72-hour clock lets fighters relocate to camps and hand over weapons \u2014 a rebasing mechanism, not a dismantling.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-16/"
+  },
+  {
    "slug": "2026-12-14",
    "issued": "2026-12-14T08:00:00.003004+02:00",
    "subject": "IRGC Claims Kuwait Airbase Strike as Hormuz Tanker Burns",
