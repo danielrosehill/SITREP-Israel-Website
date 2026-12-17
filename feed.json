@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-17",
+   "issued": "2026-12-17T08:00:00.000619+02:00",
+   "subject": "Israeli Shell Kills Four UN Peacekeepers In Golan",
+   "preheader": "Canada's spy chief attributes Toronto shootings to Iranian tradecraft as Nepal demands an investigation into the Golan strike.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-17/"
+  },
+  {
    "slug": "2026-12-16",
    "issued": "2026-12-16T08:00:00.002342+02:00",
    "subject": "Iraq Orders Kataib Hezbollah Brigades Dissolved",
