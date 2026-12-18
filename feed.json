@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-18",
+   "issued": "2026-12-18T08:00:00.002342+02:00",
+   "subject": "IRGC Claims Four Tankers Mined in Hormuz",
+   "preheader": "UKMTO has not corroborated the mining mechanism, and the IRGC's four-tanker claim is unreconciled with OSINT counts.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-18/"
+  },
+  {
    "slug": "2026-12-17",
    "issued": "2026-12-17T08:00:00.000619+02:00",
    "subject": "Israeli Shell Kills Four UN Peacekeepers In Golan",
