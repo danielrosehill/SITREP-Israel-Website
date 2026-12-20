@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-20",
+   "issued": "2026-12-20T08:00:00.001623+02:00",
+   "subject": "Tel Aviv Riot Injures 43 Police as IRGC Claims Four Tankers Hit",
+   "preheader": "An AFP review of roughly 200 incidents finds no evidence of the naval mines Tehran describes \u2014 pointing instead to drone and missile strikes.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-20/"
+  },
+  {
    "slug": "2026-12-18",
    "issued": "2026-12-18T08:00:00.002342+02:00",
    "subject": "IRGC Claims Four Tankers Mined in Hormuz",
