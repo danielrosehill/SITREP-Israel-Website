@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-21",
+   "issued": "2026-12-21T08:00:00.000673+02:00",
+   "subject": "Two Tankers Burn in Hormuz as Beirut Rally Turns Deadly",
+   "preheader": "Iran's IRGC calls both vessels mine strikes while UK maritime agency reports unknown projectiles \u2014 and the two accounts don't line up.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-21/"
+  },
+  {
    "slug": "2026-12-20",
    "issued": "2026-12-20T08:00:00.001623+02:00",
    "subject": "Tel Aviv Riot Injures 43 Police as IRGC Claims Four Tankers Hit",
