@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-22",
+   "issued": "2026-12-22T08:00:00.002442+02:00",
+   "subject": "IRGC Claims Patriot Strike at Kuwait Base",
+   "preheader": "Kuwait confirms intercepting hostile drones and missiles but names no source \u2014 and the Dhi Qar strike carries a US attribution.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-22/"
+  },
+  {
    "slug": "2026-12-21",
    "issued": "2026-12-21T08:00:00.000673+02:00",
    "subject": "Two Tankers Burn in Hormuz as Beirut Rally Turns Deadly",
