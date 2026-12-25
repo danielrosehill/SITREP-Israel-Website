@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-25",
+   "issued": "2026-12-25T08:00:00.000342+02:00",
+   "subject": "Iran Escalates Hormuz Mining Claims as US Denies Reports",
+   "preheader": "UKMTO logged an attack on a tanker exiting the strait while no independent maritime authority has corroborated a single mining claim.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-25/"
+  },
+  {
    "slug": "2026-12-23",
    "issued": "2026-12-23T08:00:00.001815+02:00",
    "subject": "Trump-Eisenkot Meeting Resets Iran Policy Track",
