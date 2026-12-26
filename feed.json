@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-26",
+   "issued": "2026-12-26T08:00:00.000852+02:00",
+   "subject": "IRGC Claims Four Tankers Mined Near Hormuz",
+   "preheader": "No flag, owner, or insurer has corroborated a single hull after four claimed mining strikes in two days.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-26/"
+  },
+  {
    "slug": "2026-12-25",
    "issued": "2026-12-25T08:00:00.000342+02:00",
    "subject": "Iran Escalates Hormuz Mining Claims as US Denies Reports",
