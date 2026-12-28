@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-28",
+   "issued": "2026-12-28T08:00:00.001444+02:00",
+   "subject": "Hezbollah Buries Commander as Beirut Blasts Ruled Factory Fire",
+   "preheader": "Trump says he approved and \"liked\" the Abu Issa strike \u2014 handing Tehran its preferred narrative of joint US-Israeli aggression.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-28/"
+  },
+  {
    "slug": "2026-12-26",
    "issued": "2026-12-26T08:00:00.000852+02:00",
    "subject": "IRGC Claims Four Tankers Mined Near Hormuz",
