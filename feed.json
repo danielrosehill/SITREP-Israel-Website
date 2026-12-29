@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-29",
+   "issued": "2026-12-29T08:00:00.000501+02:00",
+   "subject": "CENTCOM Destroys Iranian Mine-Laying Drone; Cuba Severs US Ties",
+   "preheader": "Havana's break with Washington lands the same week the US publicly owns a Hormuz intercept \u2014 Tehran reads the two as one file.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-29/"
+  },
+  {
    "slug": "2026-12-28",
    "issued": "2026-12-28T08:00:00.001444+02:00",
    "subject": "Hezbollah Buries Commander as Beirut Blasts Ruled Factory Fire",
