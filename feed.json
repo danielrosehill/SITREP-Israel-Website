@@ -2,6 +2,13 @@
  "name": "SITREP Israel",
  "reports": [
   {
+   "slug": "2026-12-31",
+   "issued": "2026-12-31T08:00:00.002027+02:00",
+   "subject": "Trump Weighs Renewed Iran Strikes as Israel Raises Alert",
+   "preheader": "Lebanese army found no weapons on the bus Israel said carried a Hezbollah arms shipment near Tripoli.",
+   "url": "https://www.sitrepisr.com/reports/2026-12-31/"
+  },
+  {
    "slug": "2026-12-29",
    "issued": "2026-12-29T08:00:00.000501+02:00",
    "subject": "CENTCOM Destroys Iranian Mine-Laying Drone; Cuba Severs US Ties",
